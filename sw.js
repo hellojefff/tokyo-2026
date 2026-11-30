@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tokyo-2026-pwa-v20';
+const CACHE_NAME = 'tokyo-2026-pwa-v20-fix';
 const ASSETS = [
   './index.html',
   './manifest.json',
