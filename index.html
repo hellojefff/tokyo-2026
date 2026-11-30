@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-<title>🍁 2026 東京深秋・8天7夜隨身手冊 (v19 幕張Outlet＆Hama壽司更新版)</title>
+<title>🍁 2026 東京深秋・8天7夜隨身手冊 (v20 日暮里搭車＆Uber圖卡版)</title>
 <meta name="theme-color" content="#9a3412">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -610,7 +610,7 @@
 
   const I18N = {
     zh: {
-      pageTitle: "🍁 2026 東京深秋・8天7夜隨身手冊 (v19 幕張Outlet＆Hama壽司更新版)",
+      pageTitle: "🍁 2026 東京深秋・8天7夜隨身手冊 (v20 日暮里搭車＆Uber圖卡版)",
       offline: "📴 目前為離線模式（已從手機快取載入完整行程與車站導航）",
       title: "🍁 2026 東京深秋・8天7夜隨身手冊",
       subtitle: "11/24(二) – 12/01(二)｜減法美學・幕張Outlet・銀座八芳帝王蟹・京王履約退稅",
@@ -746,18 +746,19 @@
         },
         {
           id: "day8",
-          title: "🗓️ Day 8｜2026/12/01（二）退房 ➔ 計程車直達日暮里 ➔ Skyliner ➔ 成田 T1 先核銷後託運 25kg ➔ 平安返台",
-          sub: "07:30 退房・日暮里飆速36分達成田・先掃KIOSK退稅再託運25kg・酷航TR867",
+          title: "🗓️ Day 8｜2026/12/01（二）退房 ➔ Uber直達日暮里（附司機圖卡）➔ Skyliner購票搭車 ➔ 成田 T1 退稅託運返台",
+          sub: "07:30 退房・Uber一般道直達日暮里東口・雙重閘門1番線Skyliner・先掃KIOSK退稅再託運25kg・TR867",
           items: [
-            { time: "07:30 - 08:46｜板橋民宿 ➔ 日暮里站 ➔ Skyliner 直達成田 T1", html: `<div class="item-content">07:30 確認室內無遺漏物品，依指示將鑰匙放回密碼箱並上鎖。<div class="taxi-box"><strong>🚕 強烈推薦計程車方案（民宿門口 ➔ 日暮里站東口）：</strong><br>07:40 於民宿門口用 Uber 或 GO App 叫車，司機協助將 25kg 行李箱平穩置入後車廂，經明治通直達「日暮里站東口」（約 8.8 公里，車程約 20～25 分鐘）。<br><strong>預估車資：</strong>約 3,200～3,600 日圓（<strong>雙人平分每人約 1,600～1,800 日圓，約台幣 350 元</strong>），免除早晨通勤尖峰在巢鴨站等電梯與推大箱轉乘之狼狽！</div><strong>08:10-08:46 京成電鐵 Skyliner：</strong>日暮里站刷票進站搭乘 Skyliner 高速特急，<strong>36 分鐘</strong>無停靠直達成田機場第一航廈地下月台（票價每人約 2,570 日圓）。</div>` },
-            { time: "09:00 - 09:20｜🚨 關鍵作業：免稅手續 KIOSK 自助機台核銷（絕對不可先去託運行李）", html: `<div class="alert-box">08:50 搭航廈大型電梯直升四樓國際線出境大廳，<strong>推著未託運之 25kg 大行李箱直奔海關專區 KIOSK 自助機台掃描護照</strong>：<br>🟢 <strong>綠燈通過：</strong>系統自動審查通過，此時方可前往酷航櫃台託運。<br>🔴 <strong>紅燈查驗：</strong>若遇海關抽檢，因保養品實物仍在身旁箱內，可立即出示受檢解鎖後再託運（單瓶大於 100ml 液體依法不可隨身手提登機）。</div>` },
-            { time: "09:25 - 15:25｜酷航報到託運 ➔ 免稅區午餐與伴手禮 ➔ 酷航 TR 867 返抵桃園", html: `<div class="item-content"><ul><li><strong>09:25-10:15：</strong>至酷航 TR 867 櫃台出示護照，將 25kg 大行李箱送上行李秤託運並領取登機證。</li><li><strong>10:15-11:40：</strong>通過安檢與自動通關，於免稅管制區享用現煮熱拉麵或和食，補足 ROYCE 生巧克力等伴手禮，11:40 抵達登機門。</li><li><strong>12:10 🛫 15:25：</strong>搭乘酷航 <strong>TR 867</strong> 起飛，平安返抵台北桃園機場 T1！</li></ul></div>` }
+            { time: "07:30 - 08:10｜🚕 退房 ➔ Uber 叫車直達「日暮里站 東口圓環」（走一般道路）", html: `<div class="item-content">07:30 確認室內無遺漏物品，依指示將鑰匙放回密碼箱並上鎖。<ul><li><strong>Uber 設定：</strong>目的地設 <strong>「日暮里駅 東口」</strong>；因有 28 吋大行李箱，建議選 <strong>UberXL</strong> 或 <strong>Uber Taxi</strong>，週二平日上班尖峰預留 25～35 分鐘車程（約 3,500～4,500 日圓）。</li></ul><div class="taxi-box"><strong>📱 上車出示給日本司機看（Show to Uber / Taxi Driver）：</strong><br>運転手さんへ<br><br><strong>日暮里駅（東口ロータリー）</strong> までお願いします。<br>首都高速は使わず、<strong>一般道</strong> で行ってください。<br><br>大きなスーツケースがトランクにあります。<br>到着後、トランクを開けていただけますか？</div><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=日暮里駅+東口" target="_blank">📍 日暮里站 東口圓環</a></div>` },
+            { time: "08:10 - 09:05｜🚄 日暮里站購票與搭車攻略 ➔ 京成 Skyliner 直達成田機場 T1", html: `<div class="item-content"><div class="shop-box"><strong>🎫 日暮里站買票＆進站步驟（面對車站走左側「北改札口」有無障礙斜坡與電梯）：</strong><ol style="padding-left:18px;margin-top:4px;"><li><strong>購買 Skyliner 車票：</strong>在京成線閘門前找藍紫色<strong>「Skyliner 券売機」</strong>（點右上角「繁體中文」選「購買 Skyliner 車票：乘車券＋特急券」，可刷卡或現金，成人 ¥2,580／人），或直接至旁側「京成電鐵人工售票窗口」說 <code>Narita Airport, Skyliner, 2 adults</code>。<em>（若改搭 Access 特快則免買票，直接刷 Suica 進站）</em></li><li><strong>認明「雙重閘門」：</strong>日暮里站緊鄰 JR 線，務必走標示<strong>「京成線のりば（Keisei Line）」</strong>的閘門（不要走進綠色 JR 閘門）；若從聯絡通道進入需過兩道閘門，並記得取回車票。</li><li><strong>搭電梯下樓至「1 號月台（1番線）」：</strong>Skyliner 固定停靠 <strong>1 號月台</strong>（往成田空港方向），依票面「號車」對應地面藍色標示排隊，車廂前後設有大型行李架；全車對號座僅 <strong>41 分鐘</strong>直達成田機場第一航廈地下月台。</li></ol></div></div>` },
+            { time: "09:10 - 09:30｜🚨 關鍵作業：免稅手續 KIOSK 自助機台核銷（絕對不可先去託運行李）", html: `<div class="alert-box">抵達後搭航廈大型電梯直升四樓國際線出境大廳，<strong>推著未託運之 25kg 大行李箱直奔海關專區 KIOSK 自助機台掃描護照</strong>：<br>🟢 <strong>綠燈通過：</strong>系統自動審查通過，此時方可前往酷航櫃台託運。<br>🔴 <strong>紅燈查驗：</strong>若遇海關抽檢，因保養品實物仍在身旁箱內，可立即出示受檢解鎖後再託運（單瓶大於 100ml 液體依法不可隨身手提登機）。</div>` },
+            { time: "09:35 - 15:25｜酷航報到託運 ➔ 免稅區午餐與伴手禮 ➔ 酷航 TR 867 返抵桃園", html: `<div class="item-content"><ul><li><strong>09:35-10:25：</strong>至酷航 TR 867 櫃台出示護照，將 25kg 大行李箱送上行李秤託運並領取登機證。</li><li><strong>10:25-11:40：</strong>通過安檢與自動通關，於免稅管制區享用現煮熱拉麵或和食，補足 ROYCE 生巧克力等伴手禮，11:40 抵達登機門。</li><li><strong>12:10 🛫 15:25：</strong>搭乘酷航 <strong>TR 867</strong> 起飛，平安返抵台北桃園機場 T1！</li></ul></div>` }
           ]
         }
       ]
     },
     ja: {
-      pageTitle: "🍁 2026 東京晩秋・7泊8日モバイル旅のしおり (v19 幕張Outlet＆Hama壽司更新版)",
+      pageTitle: "🍁 2026 東京晩秋・7泊8日モバイル旅のしおり (v20 日暮里搭車＆Uber圖卡版)",
       offline: "📴 オフラインモード中（端末キャッシュから全日程・駅ナビを表示しています）",
       title: "🍁 2026 東京晩秋・7泊8日旅のしおり",
       subtitle: "11/24(火) – 12/01(火)｜引き算の美学・九品仏の禅・幕張アウトレット・銀座八芳",
@@ -893,18 +894,19 @@
         },
         {
           id: "day8",
-          title: "🗓️ Day 8｜2026/12/01（火）チェックアウト ➔ タクシーで日暮里 ➔ スカイライナー ➔ 成田T1 先に税関手続き後に25kg預け入れ ➔ 帰国",
-          sub: "07:30出発・日暮里から最速36分で成田へ・税関KIOSKスキャン後に受託手荷物25kg・TR867",
+          title: "🗓️ Day 8｜2026/12/01（火）チェックアウト ➔ Uberで日暮里（運転手提示カード付）➔ スカイライナー ➔ 成田T1 帰国",
+          sub: "07:30出発・Uber一般道で日暮里東口・二重改札1番線スカイライナー・税関KIOSK後に25kg預け入れ・TR867",
           items: [
-            { time: "07:30 - 08:46｜板橋民泊 ➔ 日暮里駅 ➔ スカイライナーで成田T1へ", html: `<div class="item-content">07:30 忘れ物確認後、鍵をキーボックスへ戻してチェックアウト。<div class="taxi-box"><strong>🚕 推奨タクシー移動（宿泊先 ➔ 日暮里駅東口）：</strong><br>07:40にUberまたはGOアプリで配車し、25kgスーツケースをトランクへ積んで明治通り経由「日暮里駅東口」へ直行（約8.8km、約20〜25分）。<br><strong>目安料金：</strong>約3,200〜3,600円（<strong>1人あたり約1,600〜1,800円</strong>）。朝のラッシュ時の乗換負担を完全回避！</div><strong>08:10-08:46 京成スカイライナー：</strong>日暮里駅から<strong>最速36分</strong>で成田空港第1ターミナル駅へ直通（運賃 2,570円/人）。</div>` },
-            { time: "09:00 - 09:20｜🚨 重要手順：先に税関KIOSKで免税確認（絶対に先に荷物を預けないこと）", html: `<div class="alert-box">08:50 エレベーターで4F国際線出発ロビーへ上がり、<strong>25kgスーツケースを持ったまま税関専用KIOSK端末でパスポートをスキャン</strong>：<br>🟢 <strong>緑ランプ（完了）：</strong>審査通過後、スクートカウンターで受託手荷物を預け入れます。<br>🔴 <strong>赤ランプ（現物確認）：</strong>検査対象となった場合も、手元のスーツケースを開けて免税品（100ml超液体類）を提示し手続き完了後に預け入れ可能。</div>` },
-            { time: "09:25 - 15:25｜スクート搭乗手続き ➔ 免税店＆ランチ ➔ TR 867 にて台北帰着", html: `<div class="item-content"><ul><li><strong>09:25-10:15：</strong>スクート TR 867 カウンターにてパスポート提示・25kgスーツケース預け入れ・搭乗券受取。</li><li><strong>10:15-11:40：</strong>保安検査・出国審査後、制限エリア内でラーメン等の昼食＆ROYCE生チョコ等のお土産購入。11:40搭乗ゲート集合。</li><li><strong>12:10 🛫 15:25：</strong>スクート <strong>TR 867</strong> にて出発、台北桃園空港T1へ無事帰着！</li></ul></div>` }
+            { time: "07:30 - 08:10｜🚕 チェックアウト ➔ Uberで「日暮里駅 東口ロータリー」へ（一般道指定）", html: `<div class="item-content">07:30 忘れ物確認後、鍵をキーボックスへ戻してチェックアウト。<ul><li><strong>Uber配車設定：</strong>目的地は<strong>「日暮里駅 東口」</strong>。28インチスーツケースがあるため<strong>UberXL</strong>または<strong>Uber Taxi</strong>推奨（平日朝の混雑を考慮し所要約25〜35分・約3,500〜4,500円）。</li></ul><div class="taxi-box"><strong>📱 乗車時に運転手さんへ提示（Show to Driver）：</strong><br>運転手さんへ<br><br><strong>日暮里駅（東口ロータリー）</strong> までお願いします。<br>首都高速は使わず、<strong>一般道</strong> で行ってください。<br><br>大きなスーツケースがトランクにあります。<br>到着後、トランクを開けていただけますか？</div><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=日暮里駅+東口" target="_blank">📍 日暮里駅 東口ロータリー</a></div>` },
+            { time: "08:10 - 09:05｜🚄 日暮里駅 チケット購入＆乗車ガイド ➔ 京成スカイライナーで成田T1へ", html: `<div class="item-content"><div class="shop-box"><strong>🎫 日暮里駅での購入・乗車手順（駅舎左側の「北改札口」にスロープ＆エレベーターあり）：</strong><ol style="padding-left:18px;margin-top:4px;"><li><strong>スカイライナー券購入：</strong>京成線改札前の青紫色の<strong>「Skyliner券売機」</strong>（多言語対応・カード/現金可・大人2,580円）または有人窓口で乗車券＋特急券を購入（乗車券と特急券2枚重ねて改札投入・取り忘れ注意）。<em>※アクセス特急利用時は券不要・Suicaでそのまま入場</em></li><li><strong>「二重改札」に注意：</strong>JR線ではなく<strong>「京成線のりば（Keisei Line）」</strong>専用改札を通過（連絡通路経由は2回改札を通過）。</li><li><strong>エレベーターで「1番線ホーム」へ：</strong>スカイライナーは<strong>1番線</strong>発着（成田空港行き）。券面の号車番号に合わせて乗車、車両前後に大型荷物置場あり（第1ターミナルまで<strong>41分</strong>）。</li></ol></div></div>` },
+            { time: "09:10 - 09:30｜🚨 重要手順：先に税関KIOSKで免税確認（絶対に先に荷物を預けないこと）", html: `<div class="alert-box">到着後エレベーターで4F国際線出発ロビーへ上がり、<strong>25kgスーツケースを持ったまま税関専用KIOSK端末でパスポートをスキャン</strong>：<br>🟢 <strong>緑ランプ（完了）：</strong>審査通過後、スクートカウンターで受託手荷物を預け入れます。<br>🔴 <strong>赤ランプ（現物確認）：</strong>検査対象となった場合も、手元のスーツケースを開けて免税品（100ml超液体類）を提示し手続き完了後に預け入れ可能。</div>` },
+            { time: "09:35 - 15:25｜スクート搭乗手続き ➔ 免税店＆ランチ ➔ TR 867 にて台北帰着", html: `<div class="item-content"><ul><li><strong>09:35-10:25：</strong>スクート TR 867 カウンターにてパスポート提示・25kgスーツケース預け入れ・搭乗券受取。</li><li><strong>10:25-11:40：</strong>保安検査・出国審査後、制限エリア内でラーメン等の昼食＆ROYCE生チョコ等のお土産購入。11:40搭乗ゲート集合。</li><li><strong>12:10 🛫 15:25：</strong>スクート <strong>TR 867</strong> にて出発、台北桃園空港T1へ無事帰着！</li></ul></div>` }
           ]
         }
       ]
     },
     en: {
-      pageTitle: "🍁 2026 Autumn in Tokyo・8D7N Mobile Field Guide (v19 Makuhari & Hama Sushi)",
+      pageTitle: "🍁 2026 Autumn in Tokyo・8D7N Mobile Field Guide (v20 Nippori & Uber Card)",
       offline: "📴 Offline Mode Active (Full itinerary & station maps loaded from device cache)",
       title: "🍁 2026 Autumn in Tokyo・8D7N Guide",
       subtitle: "Nov 24 (Tue) – Dec 01 (Tue)｜Minimalist Aesthetics・Kuhonbutsu・Makuhari Outlet・Ginza Happo",
@@ -1040,12 +1042,13 @@
         },
         {
           id: "day8",
-          title: "🗓️ Day 8｜Dec 01 (Tue) Check-Out ➔ Taxi to Nippori ➔ Skyliner ➔ Narita T1 Customs KIOSK BEFORE 25kg Bag Drop ➔ Fly Home",
-          sub: "07:30 Check-Out・36-Min Skyliner・Scan Passport at Customs BEFORE Bag Drop・Scoot TR867",
+          title: "🗓️ Day 8｜Dec 01 (Tue) Check-Out ➔ Uber to Nippori (w/ Driver Card) ➔ Skyliner ➔ Narita T1 Tax-Free & Fly Home",
+          sub: "07:30 Check-Out・Uber Surface Roads to Nippori East Exit・Keisei Gate Track 1 Skyliner・Customs KIOSK・TR867",
           items: [
-            { time: "07:30 - 08:46｜Itabashi Airbnb ➔ Nippori Sta. ➔ Skyliner to Narita T1", html: `<div class="item-content">07:30 Double-check room and return key to lockbox.<div class="taxi-box"><strong>🚕 Strongly Recommended Taxi (Airbnb Door ➔ Nippori Sta. East Exit):</strong><br>Call Uber/GO at 07:40, load the 25kg suitcase in trunk, and ride via Meiji-dori direct to "Nippori Sta. East Exit" (~8.8 km, ~20–25 min).<br><strong>Est. Fare:</strong> ¥3,200–¥3,600 (<strong>~¥1,600–¥1,800 per person</strong>)—avoids morning rush-hour elevator queues and transfers at Sugamo!</div><strong>08:10-08:46 Keisei Skyliner:</strong> Non-stop express from Nippori to Narita Terminal 1 in <strong>36 minutes</strong> (¥2,570/person).</div>` },
-            { time: "09:00 - 09:20｜🚨 Critical Step: Customs Tax-Free KIOSK Verification BEFORE Bag Drop", html: `<div class="alert-box">08:50 Take large elevator to 4F International Departures and <strong>bring your unchecked 25kg suitcase directly to the Customs KIOSK to scan your passport</strong>:<br>🟢 <strong>Green Light:</strong> Cleared! Proceed to Scoot counter to check your 25kg suitcase.<br>🔴 <strong>Red Light Inspection:</strong> Since skincare bottles (&gt;100ml liquids, prohibited in carry-on) are still with you, show them to Customs officers to clear before checking the bag.</div>` },
-            { time: "09:25 - 15:25｜Scoot Bag Drop ➔ Airside Lunch & Duty-Free ➔ TR 867 Home to Taipei", html: `<div class="item-content"><ul><li><strong>09:25-10:15:</strong> Check in 25kg suitcase at Scoot TR 867 counter and collect boarding passes.</li><li><strong>10:15-11:40:</strong> Clear security &amp; immigration, enjoy hot ramen airside, pick up ROYCE Nama Chocolate, and arrive at boarding gate by 11:40.</li><li><strong>12:10 🛫 15:25:</strong> Depart on Scoot <strong>TR 867</strong> and arrive safely at Taipei Taoyuan Airport T1!</li></ul></div>` }
+            { time: "07:30 - 08:10｜🚕 Check-Out ➔ Uber to "Nippori Sta. East Exit Rotary" (Surface Roads)", html: `<div class="item-content">07:30 Double-check room and return key to lockbox.<ul><li><strong>Uber Settings:</strong> Set destination to <strong>"日暮里駅 東口" (Nippori Station East Exit)</strong>. Select <strong>UberXL</strong> or <strong>Uber Taxi</strong> for the 28" suitcase; allow 25–35 min for Tuesday morning traffic (~¥3,500–¥4,500).</li></ul><div class="taxi-box"><strong>📱 Show to Uber / Taxi Driver Upon Boarding:</strong><br>運転手さんへ<br><br><strong>日暮里駅（東口ロータリー）</strong> までお願いします。<br>首都高速は使わず、<strong>一般道</strong> で行ってください。<br><br>大きなスーツケースがトランクにあります。<br>到着後、トランクを開けていただけますか？</div><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=日暮里駅+東口" target="_blank">📍 Nippori Sta. East Exit</a></div>` },
+            { time: "08:10 - 09:05｜🚄 Nippori Ticket & Boarding Guide ➔ Keisei Skyliner to Narita T1", html: `<div class="item-content"><div class="shop-box"><strong>🎫 Step-by-Step at Nippori (Enter via Left "North Gate" for ramp &amp; elevator access):</strong><ol style="padding-left:18px;margin-top:4px;"><li><strong>Buy Skyliner Tickets:</strong> Use the blue/purple <strong>"Skyliner Ticket Machine"</strong> (select English/Traditional Chinese, card or cash, ¥2,580/adult) or visit the manned <strong>Keisei Ticket Counter</strong> next to the gates and say <code>Narita Airport, Skyliner, 2 adults</code>. <em>(If taking Access Express instead, just tap Suica at the gate—no paper ticket needed.)</em></li><li><strong>Watch for "Double Gates":</strong> Enter the <strong>Keisei Line (京成線のりば)</strong> gates—NOT the green JR gates. If entering via the transfer concourse, pass through both gates and remember to retrieve your tickets.</li><li><strong>Elevator Down to Track 1 (1番線):</strong> Skyliner departs from <strong>Track 1</strong> (bound for Narita Airport). Line up at your assigned car number; luggage racks are at both ends of each car (41 min to Terminal 1).</li></ol></div></div>` },
+            { time: "09:10 - 09:30｜🚨 Critical Step: Customs Tax-Free KIOSK Verification BEFORE Bag Drop", html: `<div class="alert-box">Take the large elevator to 4F International Departures and <strong>bring your unchecked 25kg suitcase directly to the Customs KIOSK to scan your passport</strong>:<br>🟢 <strong>Green Light:</strong> Cleared! Proceed to Scoot counter to check your 25kg suitcase.<br>🔴 <strong>Red Light Inspection:</strong> Since skincare bottles (&gt;100ml liquids, prohibited in carry-on) are still with you, show them to Customs officers to clear before checking the bag.</div>` },
+            { time: "09:35 - 15:25｜Scoot Bag Drop ➔ Airside Lunch & Duty-Free ➔ TR 867 Home to Taipei", html: `<div class="item-content"><ul><li><strong>09:35-10:25:</strong> Check in 25kg suitcase at Scoot TR 867 counter and collect boarding passes.</li><li><strong>10:25-11:40:</strong> Clear security &amp; immigration, enjoy hot ramen airside, pick up ROYCE Nama Chocolate, and arrive at boarding gate by 11:40.</li><li><strong>12:10 🛫 15:25:</strong> Depart on Scoot <strong>TR 867</strong> and arrive safely at Taipei Taoyuan Airport T1!</li></ul></div>` }
           ]
         }
       ]
